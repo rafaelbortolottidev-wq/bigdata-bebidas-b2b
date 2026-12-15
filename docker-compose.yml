@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: bigdata-postgres
+    env_file: .env
+    ports:
+      - "${POSTGRES_PORT}:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d
+
+volumes:
+  pg_data:
