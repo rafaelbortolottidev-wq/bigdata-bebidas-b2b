@@ -1,0 +1,11 @@
+# Segredos: nunca vão para o GitHub
+.env
+
+# Arquivos que o Python gera sozinho
+__pycache__/
+*.pyc
+.venv/
+
+# Dados: repositório guarda código, não dado
+data/
+*.parquet
