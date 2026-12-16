@@ -4,7 +4,7 @@ Para que serve: copia as tabelas do PostgreSQL para o S3 em Parquet,
 particionado por data de ingestão (sobrescreve o mesmo dia: idempotente).
 Como usar: python src/bigdata/extrator_full.py
 """
-from datetime import date
+from datetime import datetime, timezone
 import io
 
 import boto3
@@ -27,7 +27,7 @@ def ler_tabela(conn, tabela: str) -> pd.DataFrame:
 
 def gravar_parquet(s3, df: pd.DataFrame, tabela: str) -> str:
     """Grava o DataFrame em Parquet no S3 e devolve a chave usada."""
-    chave = f"bronze/{tabela}/data_ingestao={date.today():%Y-%m-%d}/{tabela}.parquet"
+    chave = f"bronze/{tabela}/data_ingestao={datetime.now(timezone.utc):%Y-%m-%d}/{tabela}.parquet"
     buffer = io.BytesIO()
     df.to_parquet(buffer, index=False)
     s3.put_object(Bucket=S3_BUCKET, Key=chave, Body=buffer.getvalue())
