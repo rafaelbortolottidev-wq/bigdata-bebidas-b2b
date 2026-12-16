@@ -1,3 +1,9 @@
+"""
+O que é: configuração central do projeto.
+Para que serve: lê o .env e monta os dados de conexão com o PostgreSQL,
+para que nenhuma senha fique escrita no código.
+"""
+
 import os
 from dotenv import load_dotenv
 

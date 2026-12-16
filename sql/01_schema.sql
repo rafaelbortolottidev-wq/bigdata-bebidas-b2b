@@ -1,3 +1,6 @@
+-- O que é: criação das 5 tabelas de origem do sistema de pedidos.
+-- Para que serve: roda sozinho na primeira vez que o banco sobe no Docker.
+
 -- Pontos de venda (bares e mercados que compram da distribuidora)
 CREATE TABLE pdv (
     id_pdv         SERIAL PRIMARY KEY,

@@ -1,3 +1,6 @@
+# O que é: lista do que o Git deve ignorar.
+# Para que serve: impede que senhas, ambientes e dados vão para o GitHub.
+
 # Segredos: nunca vão para o GitHub
 .env
 

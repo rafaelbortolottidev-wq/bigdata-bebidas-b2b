@@ -1,3 +1,7 @@
+# O que é: receita do Docker que sobe o PostgreSQL do projeto.
+# Para que serve: simula o "sistema de pedidos" da distribuidora, a fonte dos dados.
+# Como usar: docker compose up -d (liga) | docker compose down (desliga)
+
 services:
   postgres:
     image: postgres:17

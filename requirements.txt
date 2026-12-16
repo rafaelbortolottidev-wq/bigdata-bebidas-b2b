@@ -1,3 +1,7 @@
+# O que é: lista de bibliotecas Python do projeto.
+# Para que serve: qualquer pessoa instala tudo de uma vez, nas mesmas versões.
+# Como usar: pip install -r requirements.txts
+
 psycopg[binary]==3.2.*
 python-dotenv==1.0.*
 faker==33.*
