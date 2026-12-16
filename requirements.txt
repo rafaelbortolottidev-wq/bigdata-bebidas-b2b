@@ -5,3 +5,7 @@
 psycopg[binary]==3.2.*
 python-dotenv==1.0.*
 faker==33.*
+
+boto3==1.*
+pandas==2.*
+pyarrow==18.*

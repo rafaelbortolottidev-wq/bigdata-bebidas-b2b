@@ -18,3 +18,7 @@ DB_CONFIG = {
     "user": os.getenv("POSTGRES_USER"),
     "password": os.getenv("POSTGRES_PASSWORD"),
 }
+
+# Destino na AWS: bucket do Data Lake e perfil SSO do projeto
+S3_BUCKET = os.getenv("S3_BUCKET")
+AWS_PROFILE = os.getenv("AWS_PROFILE")
