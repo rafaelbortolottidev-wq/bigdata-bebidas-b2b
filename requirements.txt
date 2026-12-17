@@ -1,11 +1,16 @@
-# O que é: lista de bibliotecas Python do projeto.
-# Para que serve: qualquer pessoa instala tudo de uma vez, nas mesmas versões.
-# Como usar: pip install -r requirements.txts
-
-psycopg[binary]==3.2.*
-python-dotenv==1.0.*
-faker==33.*
-
-boto3==1.*
-pandas==2.*
-pyarrow==18.*
+boto3==1.45.1
+botocore==1.45.1
+Faker==33.3.1
+jmespath==1.1.0
+numpy==2.4.6
+pandas==2.3.3
+psycopg==3.2.13
+psycopg-binary==3.2.13
+pyarrow==18.1.0
+python-dateutil==4.0.0
+python-dotenv==1.0.1
+pytz==2026.6
+s3transfer==0.19.4
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.1
